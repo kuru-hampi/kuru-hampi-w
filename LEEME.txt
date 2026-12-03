@@ -1,0 +1,13 @@
+KURU HAMPI - Página web
+
+Contenido:
+- index.html: estructura y textos de la ficha técnica.
+- styles.css: diseño visual adaptable a computadoras y celulares.
+
+Cómo abrir:
+1. Descomprime el archivo ZIP.
+2. Abre la carpeta "kuru_hampi_web".
+3. Haz doble clic en index.html para visualizar la página en tu navegador.
+
+Puedes editar los textos en index.html y los colores, tamaños y distribución en styles.css.
+La página utiliza Google Fonts (Montserrat); si no hay conexión, se mostrará una fuente alternativa.
